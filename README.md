@@ -9,6 +9,8 @@ This repository contains my solutions for [Advent of Code 2026](https://adventof
 
 | Day | Stars | Source code | Interactive playground |
 | --- | --- | --- | --- |
+| [Day 1](https://adventofcode.com/2026/day/1) | ⭐⭐ | [day01.ua](day01.ua) | [Open in Uiua Pad](https://www.uiua.org/pad?src=0_20_0-dev_2__eJwLSCwqTvXMKygtUXjUNkHhUfdUhUddcx5NW6jwqGvHo84FDjF5XFxuRamFpal5yZmpxRBVXc0ahzY86pql8Khrtuaj6Vu4uILzi0qcKmEKK6HK-hUe9fYrIGkHKcwpSw1ILCrxz0sFq9I_PF3hUdtMhUPrjRXQTQmAuw6hL6Q8H0WfMT5dXAivKZmax-SBsSmENjeLyTO3gLBNTGPyTIwhfDBthuDD5GF6QOIQNUpcXMoKIfkKpcWpCpX5pUUKBaVVVTmpCpkgS3UUihPLUhUySxRK8iEieiUVJQqJeSkKpXnJ-bm5qXklVlzKCggXqqUVJRYrKMHVKqGFFpaAgAgBAOAerOQ=) |
+
 
 The interactive versions use example inputs and can be run directly in the browser without installing Uiua.
 
