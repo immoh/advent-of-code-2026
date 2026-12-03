@@ -10,6 +10,7 @@ This repository contains my solutions for [Advent of Code 2026](https://adventof
 | Day | Stars | Source code | Interactive playground |
 | --- | --- | --- | --- |
 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐⭐ | [day01.ua](day01.ua) | [Open in Uiua Pad](https://www.uiua.org/pad?src=0_20_0-dev_2__eJwLSCwqTvXMKygtUXjUNkHhUfdUhUddcx5NW6jwqGvHo84FDjF5XFxuRamFpal5yZmpxRBVXc0ahzY86pql8Khrtuaj6Vu4uILzi0qcKmEKK6HK-hUe9fYrIGkHKcwpSw1ILCrxz0sFq9I_PF3hUdtMhUPrjRXQTQmAuw6hL6Q8H0WfMT5dXAivKZmax-SBsSmENjeLyTO3gLBNTGPyTIwhfDBthuDD5GF6QOIQNUpcXMoKIfkKpcWpCpX5pUUKBaVVVTmpCpkgS3UUihPLUhUySxRK8iEieiUVJQqJeSkKpXnJ-bm5qXklVlzKCggXqqUVJRYrKMHVKqGFFpaAgAgBAOAerOQ=) |
+| [Day 2](https://adventofcode.com/2026/day/2) | ⭐⭐ | [day02.ua](day02.ua) | [Open in Uiua Pad](https://uiua.org/pad?src=0_20_0-dev_2__eJxlUM1Kw0AQvs9TDBsQpVaNR6-K4KFUaMDzttnWhWQnJLvR5KgQNSp4sz6Bxz6AB8FH2SeRZDEhdW873--Mh6cUx6QArniRkFQ6w-bZ6g1ZSsVqnjM4Tylupx1k6zs8QlutfzY-zK7lUotwQqGJqIVH6KN9_0Zbf-yO_T04k5nmaiF67y3N51cfP4aANI_-NC39cIS9h63vm0b2cQ3g4SVPNfoAM4py0XymymkGLvb5CbuITnYMME20jGUpLlRitNvt4cW-Vv8b9nocunXJwQ257YYLDCKa7AmXCvpAlqf5PF-xBgoITSawIJNiYsoyEigb4j5mPBcoNWpykwN9q5GrEI1aUBwLpU_Aw951Z5nyDFnHZVsncm0G3d3oFw0gxfc=) |
 
 
 The interactive versions use example inputs and can be run directly in the browser without installing Uiua.
