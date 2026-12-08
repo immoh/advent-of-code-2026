@@ -1,12 +1,18 @@
+# Common
+
+AllKnownSame                ← ≤ 1 ⧻◴ ▽ ⊸≠@?
+ReproducibleByNInstructions ← /↧ ⊕AllKnownSame ⊸(◿ ⊙(⇡ ⧻))
+MinPartitionSize            ← ⊙◌ ⍢(+1|¬ReproducibleByNInstructions) 1
+
 # Part 1
 
-Colors                      ← "roygbv"
-ParseInput                  ← ⊜□ ⊸≠@\n
-AllSame                     ← ≤ 1 ⧻◴ ▽ ⊸≠@?
-ReproducibleByNInstructions ← /↧ ⊕AllSame ⊸(◿ ⊙(⇡ ⧻))
-CandidatePartitionSizes     ← +1⇡⧻
-ReproduciblePartitionSizes  ← ▽ ⤚(≡⌟ReproducibleByNInstructions) ⊸CandidatePartitionSizes
-SolvePartOne                ← /+ ≡(⊢ ReproduciblePartitionSizes°□) ParseInput
+ParseInputOne ← ⊜□ ⊸≠@\n
+SolvePartOne  ← /+ ≡◇MinPartitionSize ParseInputOne
+
+# Part 2
+
+ParseInputTwo ← ▽ ⊸≠@\n
+SolvePartTwo  ← MinPartitionSize ParseInputTwo
 
 # Main
 
@@ -21,3 +27,4 @@ Input ← $ rgbrgbrgbr
 # Input ← &fras "input.txt"
 
 SolvePartOne Input
+SolvePartTwo Input
