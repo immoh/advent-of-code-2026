@@ -1,4 +1,4 @@
-# Part 1
+# Common
 
 ParseInstruction ← ⬚0 ↙ 3⍣(
   [0 ⋕]
@@ -28,9 +28,16 @@ ApplyOneButton ← ⨬(
 | ⋅Bksp
 ) °⊂
 
-DistinctReachableStates     ← ◴♭ ⊞(˜ApplyOneButton)
-ReachableWithinThreePresses ← ⊙◌ ⍥(⊸DistinctReachableStates)3 [0]
-SolvePartOne                ← /+ ReachableWithinThreePresses ParseInput
+DistinctReachableStates! ← ◴♭ ⊞˜^
+ReachableWithinNPresses! ← ⊙◌ ⍥(⊸DistinctReachableStates!^) ⊙[0]
+
+# Part 1
+
+SolvePartOne ← /+ ReachableWithinNPresses!ApplyOneButton 3 ParseInput
+
+# Part 2
+SafeApplyOneButton ← ⊣ ▽ ⊸<10000 ⊟⤙ApplyOneButton
+SolvePartTwo       ← /+ ReachableWithinNPresses!SafeApplyOneButton ∞ ParseInput
 
 # Main
 
@@ -40,3 +47,4 @@ Input ← "[9] [*9] [/2] [1->9] [oct] [bksp]"
 # Input ← &fras "input.txt"
 
 SolvePartOne Input
+SolvePartTwo Input
